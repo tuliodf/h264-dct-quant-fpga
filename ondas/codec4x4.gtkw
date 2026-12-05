@@ -1,0 +1,87 @@
+[timestart] 0
+[size] 1600 900
+[signals_width] 320
+[sst_width] 260
+[sst_expanded] 1
+@200
+-Controle
+@28
+codec4x4.clk
+codec4x4.rst
+@24
+codec4x4.qp[5:0]
+@200
+-Entrada (coluna de pixels)
+@28
+codec4x4.in_valid
+codec4x4.in_ready
+@24
+codec4x4.p0[7:0]
+codec4x4.p1[7:0]
+codec4x4.p2[7:0]
+codec4x4.p3[7:0]
+@200
+-DCT direta (linha de Y)
+@28
+codec4x4.u_dct.full[1:0]
+codec4x4.u_dct.wb
+codec4x4.u_dct.rb
+@24
+codec4x4.u_dct.wrow[1:0]
+codec4x4.u_dct.rcol[1:0]
+@28
+codec4x4.y_valid
+@24
+codec4x4.y_row[1:0]
+@424
+codec4x4.y0[14:0]
+codec4x4.y1[14:0]
+codec4x4.y2[14:0]
+codec4x4.y3[14:0]
+@200
+-Quantizacao (linha de Z)
+@28
+codec4x4.z_valid
+@24
+codec4x4.z_row[1:0]
+@424
+codec4x4.z0[11:0]
+codec4x4.z1[11:0]
+codec4x4.z2[11:0]
+codec4x4.z3[11:0]
+@200
+-Desquantizacao (linha de W)
+@28
+codec4x4.w_valid
+@24
+codec4x4.w_row[1:0]
+@424
+codec4x4.w0[15:0]
+codec4x4.w1[15:0]
+codec4x4.w2[15:0]
+codec4x4.w3[15:0]
+@200
+-IDCT (coluna de residuo)
+@28
+codec4x4.i_ready
+codec4x4.u_idct.full[1:0]
+codec4x4.r_valid
+@24
+codec4x4.r_col[1:0]
+@424
+codec4x4.r0[13:0]
+codec4x4.r1[13:0]
+codec4x4.r2[13:0]
+codec4x4.r3[13:0]
+@200
+-Saida (coluna reconstruida)
+@28
+codec4x4.out_valid
+@24
+codec4x4.out_col[1:0]
+codec4x4.o0[7:0]
+codec4x4.o1[7:0]
+codec4x4.o2[7:0]
+codec4x4.o3[7:0]
+[pattern_trace] 1
+[pattern_trace] 0

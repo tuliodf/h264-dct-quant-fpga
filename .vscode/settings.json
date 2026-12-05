@@ -1,0 +1,4 @@
+{
+    "python.analysis.extraPaths": ["python", "tb"],
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python"
+}

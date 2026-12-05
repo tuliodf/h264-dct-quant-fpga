@@ -1,0 +1,7 @@
+.venv/
+sim/
+resultados/
+__pycache__/
+*.ghw
+*.vcd
+results.xml
